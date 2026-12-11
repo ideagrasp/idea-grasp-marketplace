@@ -1,0 +1,13 @@
+interface:
+  display_name: "Idea Grasp — UGC Video Ads"
+  short_description: "Make a UGC video ad for your product"
+  default_prompt: "Use $idea-grasp-create-ugc-ad to make a convincing UGC product ad from my product and creator references."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "idea-grasp"
+      description: "Idea Grasp media, asset, Character, Film, and feedback tools"
+      transport: "streamable_http"
+      url: "https://app.ideagrasp.io/mcp/chatgpt"
+policy:
+  allow_implicit_invocation: true

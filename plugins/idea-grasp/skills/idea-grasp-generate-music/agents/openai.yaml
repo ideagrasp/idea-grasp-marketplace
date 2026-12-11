@@ -1,0 +1,13 @@
+interface:
+  display_name: "Idea Grasp — Songs & Music"
+  short_description: "Make songs, jingles and background music"
+  default_prompt: "Use $idea-grasp-generate-music to compose a polished music track for this request."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "idea-grasp"
+      description: "Idea Grasp media, asset, Character, Film, and feedback tools"
+      transport: "streamable_http"
+      url: "https://app.ideagrasp.io/mcp/chatgpt"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,13 @@
+interface:
+  display_name: "Idea Grasp — Voice Cloning"
+  short_description: "Record, clone and reuse your own voice"
+  default_prompt: "Use $idea-grasp-clone-voice to create and audition my consented voice clone."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "idea-grasp"
+      description: "Idea Grasp media, asset, Character, Film, and feedback tools"
+      transport: "streamable_http"
+      url: "https://app.ideagrasp.io/mcp/chatgpt"
+policy:
+  allow_implicit_invocation: true

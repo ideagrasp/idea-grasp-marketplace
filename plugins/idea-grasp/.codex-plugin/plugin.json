@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "idea-grasp",
+  "version": "1.0.0",
+  "description": "Generate and edit on-brand images, videos, speech, music, and 3D assets with Idea Grasp.",
+  "author": {
+    "name": "Idea Grasp",
+    "email": "support@ideagrasp.io",
+    "url": "https://ideagrasp.io"
+  },
+  "homepage": "https://ideagrasp.io",
+  "license": "Apache-2.0",
+  "keywords": [
+    "ai-media",
+    "image-generation",
+    "video-generation",
+    "voice-cloning",
+    "music",
+    "mcp"
+  ],
+  "skills": "./skills",
+  "mcpServers": "./.codex-plugin/mcp.json"
+}

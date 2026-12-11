@@ -1,0 +1,13 @@
+interface:
+  display_name: "Idea Grasp — AI Image Generator"
+  short_description: "Generate and edit AI images"
+  default_prompt: "Use $idea-grasp-generate-image to create or edit this image with the right model."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "idea-grasp"
+      description: "Idea Grasp media, asset, Character, Film, and feedback tools"
+      transport: "streamable_http"
+      url: "https://app.ideagrasp.io/mcp/chatgpt"
+policy:
+  allow_implicit_invocation: true

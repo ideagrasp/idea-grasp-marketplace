@@ -1,0 +1,13 @@
+interface:
+  display_name: "Idea Grasp — Swap People in a Video"
+  short_description: "Swap people in an existing video with your Characters"
+  default_prompt: "Use $idea-grasp-swap-characters to put my Character into this video in place of the person on screen."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "idea-grasp"
+      description: "Idea Grasp media, asset, Character, Film, and feedback tools"
+      transport: "streamable_http"
+      url: "https://app.ideagrasp.io/mcp/chatgpt"
+policy:
+  allow_implicit_invocation: true

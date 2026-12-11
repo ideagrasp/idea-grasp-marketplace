@@ -1,0 +1,13 @@
+interface:
+  display_name: "Idea Grasp — Brand Kit"
+  short_description: "Import brand colours, fonts and logo"
+  default_prompt: "Use $idea-grasp-brand-kit for this."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "idea-grasp"
+      description: "Idea Grasp media, asset, Character, Film, and feedback tools"
+      transport: "streamable_http"
+      url: "https://app.ideagrasp.io/mcp/chatgpt"
+policy:
+  allow_implicit_invocation: true

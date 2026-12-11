@@ -1,0 +1,13 @@
+interface:
+  display_name: "Idea Grasp — Short Films"
+  short_description: "Films over 30 seconds with consistent characters"
+  default_prompt: "Use $idea-grasp-build-film to produce this film from planning through an assembled first cut."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "idea-grasp"
+      description: "Idea Grasp media, asset, Character, Film, and feedback tools"
+      transport: "streamable_http"
+      url: "https://app.ideagrasp.io/mcp/chatgpt"
+policy:
+  allow_implicit_invocation: true

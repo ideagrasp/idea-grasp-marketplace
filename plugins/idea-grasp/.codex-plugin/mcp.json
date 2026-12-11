@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "idea-grasp": {
+      "type": "http",
+      "url": "https://app.ideagrasp.io/mcp"
+    }
+  }
+}

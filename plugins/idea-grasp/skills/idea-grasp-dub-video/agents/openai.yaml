@@ -1,0 +1,13 @@
+interface:
+  display_name: "Idea Grasp — Dub & Translate a Video"
+  short_description: "Dub a video into other languages"
+  default_prompt: "Use $idea-grasp-dub-video for this."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "idea-grasp"
+      description: "Idea Grasp media, asset, Character, Film, and feedback tools"
+      transport: "streamable_http"
+      url: "https://app.ideagrasp.io/mcp/chatgpt"
+policy:
+  allow_implicit_invocation: true

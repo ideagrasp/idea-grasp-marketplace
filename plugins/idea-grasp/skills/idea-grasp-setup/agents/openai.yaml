@@ -1,0 +1,13 @@
+interface:
+  display_name: "Idea Grasp — Getting Started"
+  short_description: "Guided first run: your first on-brand video"
+  default_prompt: "Use $idea-grasp-setup to show me what Idea Grasp can do and walk me through my first video."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "idea-grasp"
+      description: "Idea Grasp image, video, voice, Character and theme tools"
+      transport: "streamable_http"
+      url: "https://app.ideagrasp.io/mcp/chatgpt"
+policy:
+  allow_implicit_invocation: true

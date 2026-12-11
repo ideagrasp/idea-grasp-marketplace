@@ -1,0 +1,13 @@
+interface:
+  display_name: "Idea Grasp — Shorts & Reels from Long Videos"
+  short_description: "Cut long videos into Shorts, Reels and TikToks"
+  default_prompt: "Use $idea-grasp-create-reels to find strong standalone moments in my video and make social clips in my requested format, with captions when appropriate."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "idea-grasp"
+      description: "Idea Grasp transcription, media editing, and assets"
+      transport: "streamable_http"
+      url: "https://app.ideagrasp.io/mcp/chatgpt"
+policy:
+  allow_implicit_invocation: true

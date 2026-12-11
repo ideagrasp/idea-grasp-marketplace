@@ -1,0 +1,13 @@
+interface:
+  display_name: "Idea Grasp — AI Avatar"
+  short_description: "Create a consistent AI avatar of you"
+  default_prompt: "Use $idea-grasp-create-avatar to turn my photos into an approved character sheet and save my reusable avatar."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "idea-grasp"
+      description: "Idea Grasp image, Character and voice tools"
+      transport: "streamable_http"
+      url: "https://app.ideagrasp.io/mcp/chatgpt"
+policy:
+  allow_implicit_invocation: true

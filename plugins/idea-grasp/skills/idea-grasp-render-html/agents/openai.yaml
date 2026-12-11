@@ -1,0 +1,13 @@
+interface:
+  display_name: "Idea Grasp — Motion Graphics"
+  short_description: "Motion graphics, animated titles and HTML renders"
+  default_prompt: "Use $idea-grasp-render-html to render my explicit HTML, CSS, or HyperFrames composition as an image or video."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "idea-grasp"
+      description: "Idea Grasp media, asset, Character, Film, and feedback tools"
+      transport: "streamable_http"
+      url: "https://app.ideagrasp.io/mcp/chatgpt"
+policy:
+  allow_implicit_invocation: true

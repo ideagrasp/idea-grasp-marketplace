@@ -1,0 +1,13 @@
+interface:
+  display_name: "Idea Grasp — Voiceover & Text to Speech"
+  short_description: "Voiceovers and text to speech in any voice"
+  default_prompt: "Use $idea-grasp-generate-voiceover to choose or design a voice and perform this script."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "idea-grasp"
+      description: "Idea Grasp media, asset, Character, Film, and feedback tools"
+      transport: "streamable_http"
+      url: "https://app.ideagrasp.io/mcp/chatgpt"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,13 @@
+interface:
+  display_name: "Idea Grasp — AI Media Studio"
+  short_description: "Make any video, image, voice or music"
+  default_prompt: "Use $idea-grasp to choose and run the right Idea Grasp workflow for my request."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "idea-grasp"
+      description: "Idea Grasp media, asset, Character, Film, and feedback tools"
+      transport: "streamable_http"
+      url: "https://app.ideagrasp.io/mcp/chatgpt"
+policy:
+  allow_implicit_invocation: true

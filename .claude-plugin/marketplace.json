@@ -1,0 +1,12 @@
+{
+  "name": "idea-grasp-marketplace",
+  "description": "Official Idea Grasp MCP plugin marketplace for Cursor, Claude, Codex, and Agent clients.",
+  "plugins": [
+    {
+      "name": "idea-grasp",
+      "source": "./plugins/idea-grasp",
+      "description": "Generate and edit on-brand images, videos, speech, music, and 3D assets with Idea Grasp.",
+      "version": "1.0.0"
+    }
+  ]
+}
