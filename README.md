@@ -53,8 +53,10 @@ Creating studio-grade media with AI today is fragmented and expensive:
 
 | Capability | Featured Models | Exact Price |
 |---|---|---|
-| **Cinema Video Generation** | Seedance 2.5, MiniMax H3, Wan 3.0 | **75 credits (`$0.75`)** / 5s clip |
-| **Video Character & Object Swap** | Kling 4.0 Omni Edit | **125 credits (`$1.25`)** / 5s clip |
+| **Standard Cinema Video (Free-Trial Eligible)** | Seedance 2.0 Mini, MiniMax H3, Wan 3.0 | **75 credits (`$0.75`)** / 5s clip |
+| **Seedance 2.5 Flash** | 480p / 720p Native Audio | **75 / 150 credits (`$0.75` / `$1.50`)** / 5s |
+| **Seedance 2.5 Flagship Cinema** | 480p Draft / 720p / 1080p / 4K | **105 / 215 / 530 / 800 cr (`$1.05–$8.00`)** / 5s |
+| **Video Character & Object Swap** | Kling 4.0 Omni (720p / 1080p) | **125 / 185 credits (`$1.25` / `$1.85`)** / 5s |
 | **Locked Product & Character Photos** | Nano Banana 2, Seedream 5.5 | **16 credits (`$0.16`)** / image |
 | **Typography & Editorial Posters** | GPT Image 2, Nano Banana Pro 4K | **24 credits (`$0.24`)** / image |
 | **Private Voice Cloning** | Isolated Workspace Storage | **250 credits (`$2.50`)** one-time |
