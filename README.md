@@ -29,6 +29,7 @@ Creating studio-grade media with AI today is fragmented and expensive:
 
 - **Stacked Subscriptions That Reset Every Month:** Creators pay `$120–$200/mo` across separate tools (Higgsfield, Runway, HeyGen, ElevenLabs, Descript) only to watch unused credits vanish every 30 days.
 - **Endless Tab-Switching:** You draft a script in Claude or ChatGPT, upload images to a second app, animate in a third, add voiceover in a fourth, and burn captions in a fifth.
+- **Lost Files & One-Off Generations:** Generated images and videos get buried in endless chat scrollback or messy `Downloads` folders—you can't easily pull up a clip from yesterday, reference it in your current AI window, continue editing it, or keep campaign assets organized.
 - **Black-Box Billing & Runaway Agent Loops:** Most AI creative tools charge opaque prices and never refund failed, blank, or glitched renders.
 - **API Key & Model Fatigue:** Managing 6+ separate provider accounts, keys, and fast-changing model parameters just to make one 5-second video.
 
@@ -42,7 +43,8 @@ Creating studio-grade media with AI today is fragmented and expensive:
 | **`$0/mo` · Purchased Credits Never Expire** | Start with **100 free trial credits** (no credit card). Top up `$10 = 1,000 cr` (or any custom `$5–$500` amount) and keep unused credits forever. |
 | **Built-In Spend Guardrails & Auto-Refunds** | Exact credit cost shown before running, `$0.16` storyboard approval gates before `$0.75` video renders, configurable `>200 cr` confirmation threshold, and **automatic instant credit refunds** on failed or corrupted outputs. |
 | **Private Voice Cloning & Locked Characters** | Uploaded voice samples stay strictly in isolated private storage (never public CDNs, zero model training, delete anytime). Reuse locked Characters across multi-shot films & 1:1 singing covers. |
-| **2-Way Synced Web Studio** | Every generation automatically appears in **[ideagrasp.io/studio](https://ideagrasp.io/studio)** — play videos, rename assets, star favorites, organize by Project, and copy Asset IDs right back into chat in 1 click. |
+| **In-Chat Asset Referencing & Iterative Editing** | Search (`search_assets`) or reference any past image, video, or audio right inside your current AI window to keep editing—swap characters/objects, trim, reframe to 9:16, upscale to 4K, lip-sync, burn captions, or stitch clips without downloading or re-uploading. |
+| **Built-In Asset & Project Organization** | Group assets by **Project**, **Character**, tags, and favorites directly from chat (`create_budget_project`, `assign_to_budget_project`, `update_asset`) or in the 2-way synced **[Web Studio](https://ideagrasp.io/studio)**—rename, preview, and copy Asset IDs back into chat in 1 click. |
 | **Always Up-to-Date Thin Skills** | Workflow playbooks and model routing live server-side (`find_workflows` / `get_workflow`), so you always get the newest models without updating this plugin. |
 
 ---
@@ -110,8 +112,8 @@ Once connected, paste any of these directly into your chat:
    > *"Generate a 5-second luxury commercial video of an amber glass fragrance bottle on dark wet basalt stone with slow-motion water droplets, golden rim light, and crisp ASMR audio."*
 2. **Locked Studio Product Photoshoot (`16 credits`):**
    > *"Shoot this product photo on a sunlit travertine stone desk with crisp morning shadows — keep every logo and label detail 100% locked."*
-3. **Transcribe & Burn Reels Captions (`12 credits/min`):**
-   > *"Transcribe this video with word-level Whisper timestamps, export clean SRT, and burn bold Reels-style captions onto the clip."*
+3. **Reference, Continue Editing & Organize in Chat (`12–75 credits`):**
+   > *"Find the amber fragrance video I just made, reframe it to 9:16 for Reels, burn bold Whisper captions, and file both versions under my 'Q4 Launch' project."*
 
 ---
 
