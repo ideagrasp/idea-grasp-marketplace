@@ -9,7 +9,8 @@
     "url": "https://ideagrasp.io"
   },
   "homepage": "https://ideagrasp.io",
-  "license": "Apache-2.0",
+  "repository": "https://github.com/ideagrasp/idea-grasp-marketplace",
+  "license": "MIT",
   "keywords": [
     "ai-media",
     "image-generation",

@@ -66,6 +66,19 @@ Creating studio-grade media with AI today is fragmented and expensive:
 
 ---
 
+## Supported AI Clients
+
+| Client | Connection Method | Auth | Bundled Skills |
+|---|---|---|---|
+| **Claude (Web / Desktop / Code)** | Remote MCP (`https://app.ideagrasp.io/mcp`) | OAuth 2.1 | `.claude-plugin` |
+| **ChatGPT** | Apps & Connectors → Remote MCP | OAuth 2.1 | Via MCP Workflows |
+| **Google Antigravity** | `~/.gemini/config/mcp_config.json` | OAuth 2.1 | Native Skills |
+| **Cursor** | `~/.cursor/mcp.json` or Plugin Marketplace | OAuth 2.1 | `.cursor-plugin` |
+| **Codex** | `.codex-plugin` / Remote MCP | OAuth 2.1 | `.codex-plugin` |
+| **OpenClaw** | Remote MCP (`https://app.ideagrasp.io/mcp`) | OAuth 2.1 | Native Skills |
+
+---
+
 ## 1-Step AI Install (Recommended)
 
 Copy and paste this single prompt into **Claude, ChatGPT, Google Antigravity, Cursor, Codex, or OpenClaw**:
@@ -122,6 +135,20 @@ Once connected, paste any of these directly into your chat:
 - **No AI Model Training:** We never train models on your private prompts, brand assets, uploaded photos, or voice recordings.
 - **Commercial Ownership:** You own the outputs you generate and can use them freely for paid ads, ecommerce, YouTube, and client work.
 - **Support & Docs:** [ideagrasp.io](https://ideagrasp.io) · [Privacy Policy](https://ideagrasp.io/privacy) · [Terms of Service](https://ideagrasp.io/terms) · `support@ideagrasp.io`
+
+<details>
+<summary>What's Inside: All 30 Bundled Thin Skills</summary>
+
+| Category | Skills (`plugins/idea-grasp/skills/`) |
+|---|---|
+| **Core Router & Organization (5)** | `idea-grasp`, `idea-grasp-setup`, `idea-grasp-budget-projects`, `idea-grasp-brand-kit`, `idea-grasp-submit-feedback` |
+| **Video & Filmmaking (8)** | `idea-grasp-generate-video`, `idea-grasp-plan-video`, `idea-grasp-build-film`, `idea-grasp-product-video`, `idea-grasp-create-reels`, `idea-grasp-create-ugc-ad`, `idea-grasp-restyle-video`, `idea-grasp-motion-transfer` |
+| **Images, Product & Ads (6)** | `idea-grasp-generate-image`, `idea-grasp-product-photoshoot`, `idea-grasp-static-ads`, `idea-grasp-ad-variations`, `idea-grasp-thumbnail`, `idea-grasp-render-html` |
+| **Characters, Avatars & 3D (4)** | `idea-grasp-create-character`, `idea-grasp-create-avatar`, `idea-grasp-swap-characters`, `idea-grasp-create-3d-model` |
+| **Voice, Dubbing & Music (5)** | `idea-grasp-clone-voice`, `idea-grasp-generate-voiceover`, `idea-grasp-dub-video`, `idea-grasp-generate-music`, `idea-grasp-generate-sound-effects` |
+| **Post-Production & Captions (2)** | `idea-grasp-edit-media`, `idea-grasp-captions` |
+
+</details>
 
 <details>
 <summary>Local Plugin Development (Cursor Symlink)</summary>
