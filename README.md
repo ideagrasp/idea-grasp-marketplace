@@ -1,6 +1,8 @@
+![Idea Grasp — 83 AI Creative Tools Inside Your Chat](./assets/github-banner.png)
+
 # Idea Grasp
 
-**Generate and edit on-brand images, videos, voiceovers, music, and 3D assets directly inside Cursor, Claude, ChatGPT, Codex, and OpenClaw.**
+**Generate and edit on-brand images, videos, voiceovers, music, and 3D assets directly inside Claude, ChatGPT, Google Antigravity, Cursor, Codex, and OpenClaw.**
 
 - Website: https://ideagrasp.io
 - MCP Server: `https://app.ideagrasp.io/mcp`
