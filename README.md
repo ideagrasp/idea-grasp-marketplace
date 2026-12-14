@@ -106,7 +106,7 @@ Copy and paste this single prompt into **Claude, ChatGPT, Google Antigravity, Cu
   }
 }
 ```
-> Then open **Left Sidebar → Skills & Customizations** to authorize with Google (or add `"headers": { "Authorization": "Bearer YOUR_API_KEY" }` using your key from [ideagrasp.io/studio](https://ideagrasp.io/studio)), and start a **New Conversation**.
+> Click **Left Sidebar → Plugins** → Sign in / Enable **`idea-grasp`** with Google (or add `"headers": { "Authorization": "Bearer YOUR_API_KEY" }` from [ideagrasp.io/studio](https://ideagrasp.io/studio)), then press **`Cmd+N` / `Ctrl+N`** for a New Conversation.
 
 ### Cursor (`~/.cursor/mcp.json`) & Claude Code (`.mcp.json`)
 ```json
@@ -122,11 +122,12 @@ Copy and paste this single prompt into **Claude, ChatGPT, Google Antigravity, Cu
   }
 }
 ```
-> Refresh MCP in **Settings → MCP** (Cursor) or start a new session (Claude Code), then test in a new chat.
+> **Cursor:** press **`Cmd+Shift+J` / `Ctrl+Shift+J` → MCP → Refresh**, then press **`Cmd+L` / `Ctrl+L`** for a new chat.  
+> **Claude Code:** start a new `claude` session and run `/mcp` to verify.
 
 ### Claude Web / Desktop & ChatGPT (Zero-Code Connectors)
-- **Claude:** Settings → Connectors → Add custom connector → `https://app.ideagrasp.io/mcp` → sign in with Google → open a new chat.
-- **ChatGPT:** Settings → Apps & Connectors → Add MCP server → `https://app.ideagrasp.io/mcp` → sign in with Google → toggle Idea Grasp ON in a new chat.
+- **Claude:** press **`Cmd+,` / `Ctrl+,`** → **Connectors** → Add custom connector → `https://app.ideagrasp.io/mcp` → sign in with Google → press **`Cmd+N` / `Ctrl+N`** for a new chat.
+- **ChatGPT:** click **Profile (bottom-left) → Settings → Apps & Connectors** → Add MCP server → `https://app.ideagrasp.io/mcp` → sign in with Google → press **`Cmd+Shift+O` / `Ctrl+Shift+O`** and toggle **Idea Grasp ON** in the Connectors menu.
 
 ---
 
