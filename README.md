@@ -155,9 +155,9 @@ Paste this into your AI client (**Antigravity, Claude Code, Cursor, or Codex**):
 
 ### Manual Terminal Update
 ```bash
-git clone --depth 1 https://github.com/ideagrasp/idea-grasp-marketplace /tmp/idea-grasp-update
+rm -rf /tmp/idea-grasp-update && git clone --depth 1 https://github.com/ideagrasp/idea-grasp-marketplace /tmp/idea-grasp-update
 # Google Antigravity (global skills):
-cp -R /tmp/idea-grasp-update/plugins/idea-grasp/skills/* ~/.gemini/config/skills/
+mkdir -p ~/.gemini/config/skills && cp -R /tmp/idea-grasp-update/plugins/idea-grasp/skills/* ~/.gemini/config/skills/
 rm -rf /tmp/idea-grasp-update
 ```
 Then open a **New Conversation (`Cmd+N` / `Ctrl+N`)** to load the updated skills.
