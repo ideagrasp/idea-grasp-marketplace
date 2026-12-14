@@ -81,28 +81,22 @@ Creating studio-grade media with AI today is fragmented and expensive:
 
 ---
 
-## 1-Step AI Install (Recommended)
+## 1-Step AI Install (Easiest · Recommended)
 
 Copy and paste this single prompt into **Claude, ChatGPT, Google Antigravity, Cursor, Codex, or OpenClaw**:
 
-> *"Install the Idea Grasp remote MCP server (`https://app.ideagrasp.io/mcp`) and its thin skills from `https://github.com/ideagrasp/idea-grasp-marketplace` so you can generate videos, images, voiceovers, music, and captions for me. Then guide me to sign in and claim my 100 free credits."*
+> *"Install the Idea Grasp remote MCP server (`https://app.ideagrasp.io/mcp`) and thin skills from `https://github.com/ideagrasp/idea-grasp-marketplace`. Then guide me to sign in at `https://ideagrasp.io/login` for 100 free credits (or paste my `sk_...` key from `https://ideagrasp.io/studio` if OAuth doesn't pop up) and remind me to open a new chat."*
+
+**3 quick steps after pasting:**
+1. **Sign in with Google** at **[ideagrasp.io/login](https://ideagrasp.io/login)** to claim **100 free credits**.
+2. **Authorize MCP** (click OAuth when prompted — or copy your personal `sk_...` key from **[ideagrasp.io/studio](https://ideagrasp.io/studio)** and paste it to your AI so it adds the header for you).
+3. **Open a new chat** (so your client loads the newly added tools) and test with **`Check my Idea Grasp credit balance`**.
 
 ---
 
-## Manual MCP Configuration
+## Manual MCP Configuration (Alternative)
 
 ### Google Antigravity (`~/.gemini/config/mcp_config.json`)
-```json
-{
-  "mcpServers": {
-    "idea-grasp": {
-      "serverUrl": "https://app.ideagrasp.io/mcp"
-    }
-  }
-}
-```
-
-### Cursor (`~/.cursor/mcp.json`) & Claude Code
 ```json
 {
   "mcpServers": {
@@ -112,10 +106,27 @@ Copy and paste this single prompt into **Claude, ChatGPT, Google Antigravity, Cu
   }
 }
 ```
+> Then open **Left Sidebar → Skills & Customizations** to authorize with Google (or add `"headers": { "Authorization": "Bearer YOUR_API_KEY" }` using your key from [ideagrasp.io/studio](https://ideagrasp.io/studio)), and start a **New Conversation**.
 
-### Claude Web / Desktop & ChatGPT
-- **Claude:** Settings → Connectors → Add custom connector → `https://app.ideagrasp.io/mcp`
-- **ChatGPT:** Settings → Apps & Connectors → Add MCP server → `https://app.ideagrasp.io/mcp`
+### Cursor (`~/.cursor/mcp.json`) & Claude Code (`.mcp.json`)
+```json
+{
+  "mcpServers": {
+    "idea-grasp": {
+      "type": "http",
+      "url": "https://app.ideagrasp.io/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_API_KEY"
+      }
+    }
+  }
+}
+```
+> Refresh MCP in **Settings → MCP** (Cursor) or start a new session (Claude Code), then test in a new chat.
+
+### Claude Web / Desktop & ChatGPT (Zero-Code Connectors)
+- **Claude:** Settings → Connectors → Add custom connector → `https://app.ideagrasp.io/mcp` → sign in with Google → open a new chat.
+- **ChatGPT:** Settings → Apps & Connectors → Add MCP server → `https://app.ideagrasp.io/mcp` → sign in with Google → toggle Idea Grasp ON in a new chat.
 
 ---
 
