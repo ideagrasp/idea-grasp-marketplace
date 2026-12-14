@@ -144,6 +144,26 @@ Once connected, paste any of these directly into your chat:
 
 ---
 
+## Updating Local Skills
+
+> **99% of updates happen automatically in the cloud** (new AI models, pricing, routing, and workflow guides require zero local update). You only need to update local skills when a major new skill release (e.g. `v1.1.0`) adds new local skill triggers.
+
+### 1-Step AI Update (Easiest)
+Paste this into your AI client (**Antigravity, Claude Code, Cursor, or Codex**):
+
+> *"Update my Idea Grasp thin skills from `https://github.com/ideagrasp/idea-grasp-marketplace` (overwrite existing `idea-grasp*` skill folders), then remind me to press `Cmd+N` / `Ctrl+N` for a new chat."*
+
+### Manual Terminal Update
+```bash
+git clone --depth 1 https://github.com/ideagrasp/idea-grasp-marketplace /tmp/idea-grasp-update
+# Google Antigravity (global skills):
+cp -R /tmp/idea-grasp-update/plugins/idea-grasp/skills/* ~/.gemini/config/skills/
+rm -rf /tmp/idea-grasp-update
+```
+Then open a **New Conversation (`Cmd+N` / `Ctrl+N`)** to load the updated skills.
+
+---
+
 ## Privacy, Security & Support
 
 - **No AI Model Training:** We never train models on your private prompts, brand assets, uploaded photos, or voice recordings.
