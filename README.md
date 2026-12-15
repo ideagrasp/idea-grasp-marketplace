@@ -20,6 +20,8 @@
 - **Web Studio & Library:** https://ideagrasp.io/studio
 - **Remote MCP Endpoint:** `https://app.ideagrasp.io/mcp`
 - **Bundled Thin Skills:** **30** focused skills (`1` router + `29` outcome skills)
+- **Open-Source Scope (MIT):** This client plugin shell and its bundled skills are [MIT-licensed](./LICENSE) open source. The remote hosted MCP gateway (`https://app.ideagrasp.io/mcp`) is a commercial hosted service.
+- **System Status & Privacy:** https://ideagrasp.io/status · https://ideagrasp.io/privacy
 
 ---
 
@@ -39,7 +41,7 @@ Creating studio-grade media with AI today is fragmented and expensive:
 
 | Highlight | What It Means For You |
 |---|---|
-| **One Link → 83 Tools & 20+ Top Models** | Connect `https://app.ideagrasp.io/mcp` once — no separate API keys for Seedance 2.5, Kling 4.0 Omni, Nano Banana 2, GPT Image 2, MiniMax H3, Whisper, or ElevenLabs. |
+| **One Link → 83 Tools & 20+ Top Models** | Connect `https://app.ideagrasp.io/mcp` once — no separate API keys for Kling 4.5 Preview, Seedance 2.5, Kling 4.0 Omni, Nano Banana 2, GPT Image 2, MiniMax H3, Whisper, or ElevenLabs. |
 | **`$0/mo` · Purchased Credits Never Expire** | Start with **100 free trial credits** (no credit card). Top up `$10 = 1,000 cr` (or any custom `$5–$500` amount) and keep unused credits forever. |
 | **Built-In Spend Guardrails & Auto-Refunds** | Exact credit cost shown before running, `$0.16` storyboard approval gates before `$0.75` video renders, configurable `>200 cr` confirmation threshold, and **automatic instant credit refunds** on failed or corrupted outputs. |
 | **Private Voice Cloning & Locked Characters** | Uploaded voice samples stay strictly in isolated private storage (never public CDNs, zero model training, delete anytime). Reuse locked Characters across multi-shot films & 1:1 singing covers. |
