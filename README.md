@@ -136,7 +136,7 @@ Copy and paste this single prompt into **Claude, ChatGPT, Google Antigravity, Cu
   }
 }
 ```
-> **Cursor:** press **`Cmd+Shift+J` / `Ctrl+Shift+J` → MCP → Refresh**, then press **`Cmd+L` / `Ctrl+L`** for a new chat.  
+> **Cursor:** click the top-right **⚙️ Cursor Settings** → **Tools & Integrations** (or **Tools & MCP**) to sign in / verify **`ideagrasp`** turns green, then click **`+` (New Chat)** in the Agent panel.  
 > **Claude Code:** start a new `claude` session and run `/mcp` to verify.
 
 ### Claude Web / Desktop & ChatGPT (Zero-Code Connectors)
