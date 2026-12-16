@@ -114,19 +114,19 @@ Copy and paste this single prompt into **Claude, ChatGPT, Google Antigravity, Cu
 ```json
 {
   "mcpServers": {
-    "idea-grasp": {
+    "ideagrasp": {
       "serverUrl": "https://app.ideagrasp.io/mcp"
     }
   }
 }
 ```
-> Open **Customizations → MCP Servers** (refresh or restart Antigravity if needed) → Sign in / Enable **`idea-grasp`** with Google (or add `"headers": { "Authorization": "Bearer YOUR_API_KEY" }` from [ideagrasp.io/studio](https://ideagrasp.io/studio)), then press **`Cmd+N` / `Ctrl+N`** for a New Conversation.
+> Open **Customizations → MCP Servers** (refresh or restart Antigravity if needed) → Sign in / Enable **`ideagrasp`** with Google (or add `"headers": { "Authorization": "Bearer YOUR_API_KEY" }` from [ideagrasp.io/studio](https://ideagrasp.io/studio)), then press **`Cmd+N` / `Ctrl+N`** for a New Conversation.
 
 ### Cursor (`~/.cursor/mcp.json`) & Claude Code (`.mcp.json`)
 ```json
 {
   "mcpServers": {
-    "idea-grasp": {
+    "ideagrasp": {
       "type": "http",
       "url": "https://app.ideagrasp.io/mcp",
       "headers": {
@@ -189,7 +189,7 @@ Then open a **New Conversation (`Cmd+N` / `Ctrl+N`)** to load the updated skills
 
 | Category | Skills (`plugins/idea-grasp/skills/`) |
 |---|---|
-| **Core Router & Organization (5)** | `idea-grasp`, `idea-grasp-setup`, `idea-grasp-budget-projects`, `idea-grasp-brand-kit`, `idea-grasp-submit-feedback` |
+| **Core Router & Organization (5)** | `ideagrasp`, `idea-grasp-setup`, `idea-grasp-budget-projects`, `idea-grasp-brand-kit`, `idea-grasp-submit-feedback` |
 | **Video & Filmmaking (8)** | `idea-grasp-generate-video`, `idea-grasp-plan-video`, `idea-grasp-build-film`, `idea-grasp-product-video`, `idea-grasp-create-reels`, `idea-grasp-create-ugc-ad`, `idea-grasp-restyle-video`, `idea-grasp-motion-transfer` |
 | **Images, Product & Ads (6)** | `idea-grasp-generate-image`, `idea-grasp-product-photoshoot`, `idea-grasp-static-ads`, `idea-grasp-ad-variations`, `idea-grasp-thumbnail`, `idea-grasp-render-html` |
 | **Characters, Avatars & 3D (4)** | `idea-grasp-create-character`, `idea-grasp-create-avatar`, `idea-grasp-swap-characters`, `idea-grasp-create-3d-model` |

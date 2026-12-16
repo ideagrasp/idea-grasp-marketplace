@@ -5,7 +5,7 @@ interface:
 dependencies:
   tools:
     - type: "mcp"
-      value: "idea-grasp"
+      value: "ideagrasp"
       description: "Idea Grasp image, Character and voice tools"
       transport: "streamable_http"
       url: "https://app.ideagrasp.io/mcp/chatgpt"
