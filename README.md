@@ -115,12 +115,12 @@ Copy and paste this single prompt into **Claude, ChatGPT, Google Antigravity, Cu
 {
   "mcpServers": {
     "idea-grasp": {
-      "url": "https://app.ideagrasp.io/mcp"
+      "serverUrl": "https://app.ideagrasp.io/mcp"
     }
   }
 }
 ```
-> Click **Left Sidebar → Plugins** → Sign in / Enable **`idea-grasp`** with Google (or add `"headers": { "Authorization": "Bearer YOUR_API_KEY" }` from [ideagrasp.io/studio](https://ideagrasp.io/studio)), then press **`Cmd+N` / `Ctrl+N`** for a New Conversation.
+> Open **Customizations → MCP Servers** (refresh or restart Antigravity if needed) → Sign in / Enable **`idea-grasp`** with Google (or add `"headers": { "Authorization": "Bearer YOUR_API_KEY" }` from [ideagrasp.io/studio](https://ideagrasp.io/studio)), then press **`Cmd+N` / `Ctrl+N`** for a New Conversation.
 
 ### Cursor (`~/.cursor/mcp.json`) & Claude Code (`.mcp.json`)
 ```json
