@@ -120,7 +120,7 @@ Copy and paste this single prompt into **Claude, ChatGPT, Google Antigravity, Cu
   }
 }
 ```
-> Open **Customizations → MCP Servers** (refresh or restart Antigravity if needed) → Sign in / Enable **`ideagrasp`** with Google (or add `"headers": { "Authorization": "Bearer YOUR_API_KEY" }` from [ideagrasp.io/studio](https://ideagrasp.io/studio)), then press **`Cmd+N` / `Ctrl+N`** for a New Conversation.
+> Open **Customizations → MCP Servers** (refresh or restart Antigravity if needed) → Sign in / Enable **`ideagrasp`** with Google (or add `"headers": { "Authorization": "Bearer YOUR_API_KEY" }` from [ideagrasp.io/studio](https://ideagrasp.io/studio)), then click **`+` (New Conversation)** in the Agent panel.
 
 ### Cursor (`~/.cursor/mcp.json`) & Claude Code (`.mcp.json`)
 ```json
@@ -140,8 +140,8 @@ Copy and paste this single prompt into **Claude, ChatGPT, Google Antigravity, Cu
 > **Claude Code:** start a new `claude` session and run `/mcp` to verify.
 
 ### Claude Web / Desktop & ChatGPT (Zero-Code Connectors)
-- **Claude:** press **`Cmd+,` / `Ctrl+,`** → **Connectors** → Add custom connector → `https://app.ideagrasp.io/mcp` → sign in with Google → press **`Cmd+N` / `Ctrl+N`** for a new chat.
-- **ChatGPT:** click **Profile (bottom-left) → Settings → Apps & Connectors** → Add MCP server → `https://app.ideagrasp.io/mcp` → sign in with Google → press **`Cmd+Shift+O` / `Ctrl+Shift+O`** and toggle **Idea Grasp ON** in the Connectors menu.
+- **Claude:** click **Profile (bottom-left) → Settings / Customize → Connectors** → Add custom connector → `https://app.ideagrasp.io/mcp` → sign in with Google → click **New chat** in the left sidebar.
+- **ChatGPT:** click **Profile (bottom-left) → Settings → Apps & Connectors** → Add MCP server → `https://app.ideagrasp.io/mcp` → sign in with Google → click **New chat** (top-left) and toggle **Idea Grasp ON** in the Connectors menu.
 
 ---
 
@@ -165,7 +165,7 @@ Once connected, paste any of these directly into your chat:
 ### 1-Step AI Update (Easiest)
 Paste this into your AI client (**Antigravity, Claude Code, Cursor, or Codex**):
 
-> *"Update my Idea Grasp thin skills from `https://github.com/ideagrasp/idea-grasp-marketplace` (overwrite existing `idea-grasp*` skill folders), then remind me to press `Cmd+N` / `Ctrl+N` for a new chat."*
+> *"Update my Idea Grasp thin skills from `https://github.com/ideagrasp/idea-grasp-marketplace` (overwrite existing `idea-grasp*` skill folders), then remind me to start a new chat."*
 
 ### Manual Terminal Update
 ```bash
@@ -174,7 +174,7 @@ rm -rf /tmp/idea-grasp-update && git clone --depth 1 https://github.com/ideagras
 mkdir -p ~/.gemini/config/skills && cp -R /tmp/idea-grasp-update/plugins/idea-grasp/skills/* ~/.gemini/config/skills/
 rm -rf /tmp/idea-grasp-update
 ```
-Then open a **New Conversation (`Cmd+N` / `Ctrl+N`)** to load the updated skills.
+Then open a **New Conversation** in the Agent panel to load the updated skills.
 
 ---
 
