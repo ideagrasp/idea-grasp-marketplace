@@ -7,9 +7,16 @@
 <p align="center">
   <a href="https://ideagrasp.io"><img src="https://img.shields.io/badge/Website-ideagrasp.io-38bdf8?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a>
   <a href="https://ideagrasp.io/features"><img src="https://img.shields.io/badge/Creative_Tools-83_Tools_%C2%B7_20%2B_Models-6366f1?style=flat-square" alt="83 Tools" /></a>
-  <a href="https://ideagrasp.io/pricing"><img src="https://img.shields.io/badge/Pricing-%240%2Fmo_%C2%B7_100_Free_Credits-10b981?style=flat-square" alt="Pricing" /></a>
+  <a href="https://ideagrasp.io/pricing"><img src="https://img.shields.io/badge/Pricing-%240%2Fmo_%C2%B7_Paid_Credits_Never_Expire-10b981?style=flat-square" alt="Pricing" /></a>
   <a href="https://ideagrasp.io/studio"><img src="https://img.shields.io/badge/Workspace-Web_Studio-0ea5e9?style=flat-square" alt="Studio" /></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-slate?style=flat-square" alt="MIT License" /></a>
+</p>
+
+<p align="center">
+  <a href="https://www.producthunt.com/products/idea-grasp?launch=idea-grasp"><img src="https://img.shields.io/badge/Product_Hunt-Live-da552f?style=flat-square" alt="Product Hunt" /></a>
+  <a href="https://grok-build.directory/plugins/idea-grasp-marketplace"><img src="https://img.shields.io/badge/Grok_Build_Directory-Verified_Plugin-111827?style=flat-square" alt="Grok Build Directory" /></a>
+  <a href="https://glama.ai/mcp/connectors/io.github.ideagrasp/idea-grasp"><img src="https://img.shields.io/badge/Glama_MCP-OAuth_Verified-059669?style=flat-square" alt="Glama MCP Directory" /></a>
+  <a href="https://www.g2.com/products/idea-grasp/reviews"><img src="https://img.shields.io/badge/G2-Verified_Listing-ff492c?style=flat-square" alt="G2" /></a>
 </p>
 
 # Idea Grasp — 83 AI Creative Tools Inside Your AI Chat
@@ -21,7 +28,9 @@
 - **Remote MCP Endpoint:** `https://app.ideagrasp.io/mcp`
 - **Bundled Thin Skills:** **30** focused skills (`1` router + `29` outcome skills)
 - **Open-Source Scope (MIT):** This client plugin shell and its bundled skills are [MIT-licensed](./LICENSE) open source. The remote hosted MCP gateway (`https://app.ideagrasp.io/mcp`) is a commercial hosted service.
-- **System Status & Privacy:** https://ideagrasp.io/status · https://ideagrasp.io/privacy
+- **System Status & Privacy:** https://ideagrasp.io/status · https://ideagrasp.io/privacy · https://ideagrasp.io/terms
+- **Zero Local Data Collection:** This client plugin shell runs **zero local background telemetry** — it only registers the remote MCP endpoint (`https://app.ideagrasp.io/mcp`) and thin Markdown skill playbooks inside your AI client.
+- **Verified Directories:** [Product Hunt](https://www.producthunt.com/products/idea-grasp?launch=idea-grasp) · [Grok Build Directory](https://grok-build.directory/plugins/idea-grasp-marketplace) · [Glama MCP](https://glama.ai/mcp/connectors/io.github.ideagrasp/idea-grasp) · [G2](https://www.g2.com/products/idea-grasp/reviews)
 
 ---
 
@@ -41,9 +50,9 @@ Creating studio-grade media with AI today is fragmented and expensive:
 
 | Highlight | What It Means For You |
 |---|---|
-| **One Link → 83 Tools & 20+ Top Models** | Connect `https://app.ideagrasp.io/mcp` once — no separate API keys for Kling 4.5 Preview, Seedance 2.5, Kling 4.0 Omni, Nano Banana 2, GPT Image 2, MiniMax H3, Whisper, or ElevenLabs. |
-| **`$0/mo` · Purchased Credits Never Expire** | Start with **100 free trial credits** (no credit card). Top up `$10 = 1,000 cr` (or any custom `$5–$500` amount) and keep unused credits forever. |
-| **Built-In Spend Guardrails & Auto-Refunds** | Exact credit cost shown before running, `$0.16` storyboard approval gates before `$0.75` video renders, configurable `>200 cr` confirmation threshold, and **automatic instant credit refunds** on failed or corrupted outputs. |
+| **One Link → 83 Tools & 20+ Top Models** | Connect `https://app.ideagrasp.io/mcp` once — no separate API keys for **Kling 4.5 (3–45s)**, **HappyWan (2–45s)**, **Nano Banana 3 (8K & transparent PNG)**, Seedance 2.5, Kling 4.0 Omni, GPT Image 2, MiniMax H3, Whisper, or ElevenLabs. |
+| **`$0/mo` · Purchased Credits Never Expire** | Start with **free trial credits** (up to 100 cr by region, 14-day validity, no credit card). Top up `$5 = 500 cr` or `$10 = 1,000 cr` and keep unused purchased credits forever. |
+| **Built-In Spend Guardrails & Auto-Refunds** | Exact credit cost shown before running, `$0.12–$0.18` storyboard approval gates before video renders, configurable `300 cr` confirmation threshold & spend caps, and **automatic instant credit refunds** on failed or corrupted outputs. |
 | **Private Voice Cloning & Locked Characters** | Uploaded voice samples stay strictly in isolated private storage (never public CDNs, zero model training, delete anytime). Reuse locked Characters across multi-shot films & 1:1 singing covers. |
 | **In-Chat Asset Referencing & Iterative Editing** | Search (`search_assets`) or reference any past image, video, or audio right inside your current AI window to keep editing—swap characters/objects, trim, reframe to 9:16, upscale to 4K, lip-sync, burn captions, or stitch clips without downloading or re-uploading. |
 | **Built-In Asset & Project Organization** | Group assets by **Project**, **Character**, tags, and favorites directly from chat (`create_budget_project`, `assign_to_budget_project`, `update_asset`) or in the 2-way synced **[Web Studio](https://ideagrasp.io/studio)**—rename, preview, and copy Asset IDs back into chat in 1 click. |
@@ -55,10 +64,13 @@ Creating studio-grade media with AI today is fragmented and expensive:
 
 | Capability | Featured Models | Exact Price |
 |---|---|---|
+| **Kling 4.5 Cinema Video (3–45s + Native Audio)** | 480p Draft / 1080p Master | **40 / 150 credits (`$0.40` / `$1.50`)** / 5s |
+| **HappyWan Multi-Ref Video (2–45s + Audio)** | 480p / 720p / 1080p | **40 / 75 / 125 credits (`$0.40`–`$1.25`)** / 5s |
 | **Standard Cinema Video (Free-Trial Eligible)** | Seedance 2.0 Mini, MiniMax H3, Wan 3.0 | **75 credits (`$0.75`)** / 5s clip |
 | **Seedance 2.5 Flash** | 480p / 720p Native Audio | **75 / 150 credits (`$0.75` / `$1.50`)** / 5s |
 | **Seedance 2.5 Flagship Cinema** | 480p Draft / 720p / 1080p / 4K | **105 / 215 / 530 / 800 cr (`$1.05–$8.00`)** / 5s |
 | **Video Character & Object Swap** | Kling 4.0 Omni (720p / 1080p) | **125 / 185 credits (`$1.25` / `$1.85`)** / 5s |
+| **8K & Native Transparent PNG Images** | Nano Banana 3 (1K / 2K / 4K / 8K) | **12 / 18 / 32 / 68 cr (`$0.12–$0.68`)** / image |
 | **Locked Product & Character Photos** | Nano Banana 2, Seedream 5.5 | **16 credits (`$0.16`)** / image |
 | **Typography & Editorial Posters** | GPT Image 2, Nano Banana Pro 4K | **24 credits (`$0.24`)** / image |
 | **Private Voice Cloning** | Isolated Workspace Storage | **250 credits (`$2.50`)** one-time |
