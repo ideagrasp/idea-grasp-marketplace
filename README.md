@@ -51,11 +51,11 @@ Creating studio-grade media with AI today is fragmented and expensive:
 | Highlight | What It Means For You |
 |---|---|
 | **One Link → 83 Tools & 20+ Top Models** | Connect `https://app.ideagrasp.io/mcp` once — no separate API keys for **Kling 4.5 (3–45s)**, **HappyWan (2–45s)**, **Nano Banana 3 (8K & transparent PNG)**, Seedance 2.5, Kling 4.0 Omni, GPT Image 2, MiniMax H3, Whisper, or ElevenLabs. |
-| **`$0/mo` · Purchased Credits Never Expire** | Start with **free trial credits** (up to 100 cr by region, 14-day validity, no credit card). Top up `$5 = 500 cr` or `$10 = 1,000 cr` and keep unused purchased credits forever. |
+| **`$0/mo` · Purchased Credits Never Expire** | Start with **50 free trial credits** (14-day validity, no credit card, watermark-free). Optional pay-as-you-go packs start at **`$10 = 1,000 cr`** up to **`$500 = 57,500 cr (+15% bonus)`** — purchased credits never expire. |
 | **Built-In Spend Guardrails & Auto-Refunds** | Exact credit cost shown before running, `$0.12–$0.18` storyboard approval gates before video renders, configurable `300 cr` confirmation threshold & spend caps, and **automatic instant credit refunds** on failed or corrupted outputs. |
 | **Private Voice Cloning & Locked Characters** | Uploaded voice samples stay strictly in isolated private storage (never public CDNs, zero model training, delete anytime). Reuse locked Characters across multi-shot films & 1:1 singing covers. |
 | **In-Chat Asset Referencing & Iterative Editing** | Search (`search_assets`) or reference any past image, video, or audio right inside your current AI window to keep editing—swap characters/objects, trim, reframe to 9:16, upscale to 4K, lip-sync, burn captions, or stitch clips without downloading or re-uploading. |
-| **Built-In Asset & Project Organization** | Group assets by **Project**, **Character**, tags, and favorites directly from chat (`create_budget_project`, `assign_to_budget_project`, `update_asset`) or in the 2-way synced **[Web Studio](https://ideagrasp.io/studio)**—rename, preview, and copy Asset IDs back into chat in 1 click. |
+| **Built-In Asset & Project Organization** | Group assets by **Project**, **Character**, tags, and favorites directly from chat (`create_budget_project`, `assign_to_budget_project`, `update_asset`) or in the 2-way synced **[Web Studio](https://ideagrasp.io/studio)** — preview videos/images, inspect **3D `.glb` models in interactive 360°**, upload `.glb`/media, export multi-format meshes, and copy Asset IDs back into chat in 1 click. |
 | **Always Up-to-Date Thin Skills** | Workflow playbooks and model routing live server-side (`find_workflows` / `get_workflow`), so you always get the newest models without updating this plugin. |
 
 ---
@@ -73,6 +73,7 @@ Creating studio-grade media with AI today is fragmented and expensive:
 | **8K & Native Transparent PNG Images** | Nano Banana 3 (1K / 2K / 4K / 8K) | **12 / 18 / 32 / 68 cr (`$0.12–$0.68`)** / image |
 | **Locked Product & Character Photos** | Nano Banana 2, Seedream 5.5 | **16 credits (`$0.16`)** / image |
 | **Typography & Editorial Posters** | GPT Image 2, Nano Banana Pro 4K | **24 credits (`$0.24`)** / image |
+| **Rigged 3D Game Models (`.GLB`/`.FBX`/`.USDZ`/`.OBJ`/`.STL`)** | Meshy 7.1 (Humanoid Rigging), Tripo H3.1 | **200 credits (`$2.00`)** / model |
 | **Private Voice Cloning** | Isolated Workspace Storage | **250 credits (`$2.50`)** one-time |
 | **1:1 Singing Cover + Lyric Video** | Demucs + Private RVC + Whisper Sync | **35–80 credits (`$0.35–$0.80`)** |
 | **Transcription & Reels Captions** | Whisper Word-Level Alignment | **12 credits (`$0.12`)** / min |
@@ -87,7 +88,7 @@ Creating studio-grade media with AI today is fragmented and expensive:
 | Client | Connection Method | Auth | Bundled Skills |
 |---|---|---|---|
 | **Claude (Web / Desktop / Code)** | Remote MCP (`https://app.ideagrasp.io/mcp`) | OAuth 2.1 | `.claude-plugin` |
-| **ChatGPT** | Apps & Connectors → Remote MCP | OAuth 2.1 | Via MCP Workflows |
+| **ChatGPT** | Apps & Connectors → Remote MCP (`https://app.ideagrasp.io/mcp/chatgpt`) | OAuth 2.1 | Via MCP Workflows |
 | **Google Antigravity** | `~/.gemini/config/mcp_config.json` | OAuth 2.1 | Native Skills |
 | **Cursor** | `~/.cursor/mcp.json` or Plugin Marketplace | OAuth 2.1 | `.cursor-plugin` |
 | **Codex** | `.codex-plugin` / Remote MCP | OAuth 2.1 | `.codex-plugin` |
@@ -99,10 +100,10 @@ Creating studio-grade media with AI today is fragmented and expensive:
 
 Copy and paste this single prompt into **Claude, ChatGPT, Google Antigravity, Cursor, Codex, or OpenClaw**:
 
-> *"Install the Idea Grasp remote MCP server (`https://app.ideagrasp.io/mcp`) and thin skills from `https://github.com/ideagrasp/idea-grasp-marketplace`. Then guide me to sign in at `https://ideagrasp.io/login` for 100 free credits (or paste my `sk_...` key from `https://ideagrasp.io/studio` if OAuth doesn't pop up) and remind me to open a new chat."*
+> *"Install the Idea Grasp remote MCP server (`https://app.ideagrasp.io/mcp`) and thin skills from `https://github.com/ideagrasp/idea-grasp-marketplace`. Then guide me to sign in at `https://ideagrasp.io/login` for 50 free credits (or paste my `sk_...` key from `https://ideagrasp.io/studio` if OAuth doesn't pop up) and remind me to open a new chat."*
 
 **3 quick steps after pasting:**
-1. **Sign in with Google** at **[ideagrasp.io/login](https://ideagrasp.io/login)** to claim **100 free credits**.
+1. **Sign in with Google or Email Magic Link** at **[ideagrasp.io/login](https://ideagrasp.io/login)** to claim **50 free credits** (no credit card required).
 2. **Authorize MCP** (click OAuth when prompted — or copy your personal `sk_...` key from **[ideagrasp.io/studio](https://ideagrasp.io/studio)** and paste it to your AI so it adds the header for you).
 3. **Open a new chat** (so your client loads the newly added tools) and test with **`Check my Idea Grasp credit balance`**.
 
@@ -120,7 +121,7 @@ Copy and paste this single prompt into **Claude, ChatGPT, Google Antigravity, Cu
   }
 }
 ```
-> Open **Customizations → MCP Servers** (refresh or restart Antigravity if needed) → Sign in / Enable **`ideagrasp`** with Google (or add `"headers": { "Authorization": "Bearer YOUR_API_KEY" }` from [ideagrasp.io/studio](https://ideagrasp.io/studio)), then click **`+` (New Conversation)** in the Agent panel.
+> Open **Customizations → MCP Servers** (refresh or restart Antigravity if needed) → Sign in / Enable **`ideagrasp`** with Google or Email Magic Link (or add `"headers": { "Authorization": "Bearer YOUR_API_KEY" }` from [ideagrasp.io/studio](https://ideagrasp.io/studio)), then click **`+` (New Conversation)** in the Agent panel.
 
 ### Cursor (`~/.cursor/mcp.json`) & Claude Code (`.mcp.json`)
 ```json
@@ -140,20 +141,20 @@ Copy and paste this single prompt into **Claude, ChatGPT, Google Antigravity, Cu
 > **Claude Code:** start a new `claude` session and run `/mcp` to verify.
 
 ### Claude Web / Desktop & ChatGPT (Zero-Code Connectors)
-- **Claude:** click **Profile (bottom-left) → Settings / Customize → Connectors** → Add custom connector → `https://app.ideagrasp.io/mcp` → sign in with Google → click **New chat** in the left sidebar.
-- **ChatGPT:** click **Profile (bottom-left) → Settings → Apps & Connectors** → Add MCP server → `https://app.ideagrasp.io/mcp` → sign in with Google → click **New chat** (top-left) and toggle **Idea Grasp ON** in the Connectors menu.
+- **Claude:** click **Profile (bottom-left) → Settings / Customize → Connectors** → Add custom connector → `https://app.ideagrasp.io/mcp` → sign in with Google or Email Magic Link → click **New chat** in the left sidebar.
+- **ChatGPT:** click **Profile (bottom-left) → Settings → Apps & Connectors** → Add MCP server → `https://app.ideagrasp.io/mcp/chatgpt` → sign in with Google or Email Magic Link → click **New chat** (top-left) and toggle **Idea Grasp ON** in the Connectors menu.
 
 ---
 
-## Try Your First 3 Prompts (Covered by 100 Free Credits)
+## Try Your First 3 Prompts (Covered by 50 Free Credits)
 
 Once connected, paste any of these directly into your chat:
 
-1. **Cinema Product Commercial (`75 credits`):**
-   > *"Generate a 5-second luxury commercial video of an amber glass fragrance bottle on dark wet basalt stone with slow-motion water droplets, golden rim light, and crisp ASMR audio."*
+1. **Cinema Product Commercial (`40 credits` · Kling 4.5 480p Draft + Native Audio):**
+   > *"Use video/kling-4.5 (5s, 480p, native audio) to generate a luxury commercial video of an amber glass fragrance bottle on dark wet basalt stone with slow-motion water droplets, golden rim light, and crisp ASMR audio."*
 2. **Locked Studio Product Photoshoot (`16 credits`):**
    > *"Shoot this product photo on a sunlit travertine stone desk with crisp morning shadows — keep every logo and label detail 100% locked."*
-3. **Reference, Continue Editing & Organize in Chat (`12–75 credits`):**
+3. **Reference, Continue Editing & Organize in Chat (`12–40 credits`):**
    > *"Find the amber fragrance video I just made, reframe it to 9:16 for Reels, burn bold Whisper captions, and file both versions under my 'Q4 Launch' project."*
 
 ---
@@ -189,7 +190,7 @@ Then open a **New Conversation** in the Agent panel to load the updated skills.
 
 | Category | Skills (`plugins/idea-grasp/skills/`) |
 |---|---|
-| **Core Router & Organization (5)** | `ideagrasp`, `idea-grasp-setup`, `idea-grasp-budget-projects`, `idea-grasp-brand-kit`, `idea-grasp-submit-feedback` |
+| **Core Router & Organization (5)** | `idea-grasp`, `idea-grasp-setup`, `idea-grasp-budget-projects`, `idea-grasp-brand-kit`, `idea-grasp-submit-feedback` |
 | **Video & Filmmaking (8)** | `idea-grasp-generate-video`, `idea-grasp-plan-video`, `idea-grasp-build-film`, `idea-grasp-product-video`, `idea-grasp-create-reels`, `idea-grasp-create-ugc-ad`, `idea-grasp-restyle-video`, `idea-grasp-motion-transfer` |
 | **Images, Product & Ads (6)** | `idea-grasp-generate-image`, `idea-grasp-product-photoshoot`, `idea-grasp-static-ads`, `idea-grasp-ad-variations`, `idea-grasp-thumbnail`, `idea-grasp-render-html` |
 | **Characters, Avatars & 3D (4)** | `idea-grasp-create-character`, `idea-grasp-create-avatar`, `idea-grasp-swap-characters`, `idea-grasp-create-3d-model` |
