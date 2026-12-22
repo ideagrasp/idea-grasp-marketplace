@@ -25,6 +25,7 @@
 
 - **Website:** https://ideagrasp.io
 - **Web Studio & Library:** https://ideagrasp.io/studio
+- **Multi-Agent Parallel Pipelines:** https://ideagrasp.io/multi-agent
 - **Remote MCP Endpoint:** `https://app.ideagrasp.io/mcp`
 - **Bundled Thin Skills:** **30** focused skills (`1` router + `29` outcome skills)
 - **Open-Source Scope (MIT):** This client plugin shell and its bundled skills are [MIT-licensed](./LICENSE) open source. The remote hosted MCP gateway (`https://app.ideagrasp.io/mcp`) is a commercial hosted service.
@@ -52,6 +53,7 @@ Creating studio-grade media with AI today is fragmented and expensive:
 |---|---|
 | **One Link → 83 Tools & 20+ Top Models** | Connect `https://app.ideagrasp.io/mcp` once — no separate API keys for **Kling 4.5 (3–45s)**, **HappyWan (2–45s)**, **Nano Banana 3 (8K & transparent PNG)**, Seedance 2.5, Kling 4.0 Omni, GPT Image 2, MiniMax H3, Whisper, or ElevenLabs. |
 | **`$0/mo` · Purchased Credits Never Expire** | Start with **50 free trial credits** (14-day validity, no credit card, watermark-free). Optional pay-as-you-go packs start at **`$10 = 1,000 cr`** up to **`$500 = 57,500 cr (+15% bonus)`** — purchased credits never expire. |
+| **Multi-Agent Pipelines & Unlimited Auto-Queue** | Run Image, Video, and Post-Production agents simultaneously on one shared workspace with up to **25 scoped Sub-API Keys** and independent per-agent budget caps. Transparent 3-tier parallelism (**Free:** 2 parallel + 2 queue · **Creator `$10+`:** 10 parallel + unlimited auto-queue · **Studio `$100+`:** 30 parallel + unlimited auto-queue in the P0 priority lane) with live progress & 0-credit auto-refunded failure cards in **[Web Studio](https://ideagrasp.io/studio)** ([setup guide](https://ideagrasp.io/multi-agent)). |
 | **Built-In Spend Guardrails & Auto-Refunds** | Exact credit cost shown before running, `$0.12–$0.18` storyboard approval gates before video renders, configurable `300 cr` confirmation threshold & spend caps, and **automatic instant credit refunds** on failed or corrupted outputs. |
 | **Private Voice Cloning & Locked Characters** | Uploaded voice samples stay strictly in isolated private storage (never public CDNs, zero model training, delete anytime). Reuse locked Characters across multi-shot films & 1:1 singing covers. |
 | **In-Chat Asset Referencing & Iterative Editing** | Search (`search_assets`) or reference any past image, video, or audio right inside your current AI window to keep editing—swap characters/objects, trim, reframe to 9:16, upscale to 4K, lip-sync, burn captions, or stitch clips without downloading or re-uploading. |
