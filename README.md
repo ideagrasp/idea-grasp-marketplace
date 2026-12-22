@@ -20,6 +20,8 @@
 </p>
 
 # Idea Grasp — 83 AI Creative Tools Inside Your AI Chat
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ideagrasp-idea-grasp-marketplace-8ba8733f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ideagrasp-idea-grasp-marketplace-8ba8733f)
+
 
 **Generate and edit cinema videos, reference-locked product photoshoots, private voice clones, 1:1 AI singing covers, Whisper captions, and 3D assets directly inside Claude, ChatGPT, Google Antigravity, Cursor, Codex, and OpenClaw.**
 
