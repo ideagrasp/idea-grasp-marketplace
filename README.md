@@ -52,7 +52,7 @@ Creating studio-grade media with AI today is fragmented and expensive:
 | Highlight | What It Means For You |
 |---|---|
 | **One Link → 83 Tools & 20+ Top Models** | Connect `https://app.ideagrasp.io/mcp` once — no separate API keys for **Kling 4.5 (3–45s)**, **HappyWan (2–45s)**, **Nano Banana 3 (8K & transparent PNG)**, Seedance 2.5, Kling 4.0 Omni, GPT Image 2, MiniMax H3, Whisper, or ElevenLabs. |
-| **`$0/mo` · Purchased Credits Never Expire** | Start with **50 free trial credits** (14-day validity, no credit card, watermark-free). Optional pay-as-you-go packs start at **`$10 = 1,000 cr`** up to **`$500 = 57,500 cr (+15% bonus)`** — purchased credits never expire. |
+| **`$0/mo` · Purchased Credits Never Expire** | Start with **up to 100 free trial credits** (100 cr in US/EU/JP/SG, 50 cr in standard regions; 14-day validity, no credit card, watermark-free). Optional pay-as-you-go packs start at **`$5 = 500 cr`** / **`$10 = 1,000 cr`** up to **`$500 = 57,500 cr (+15% bonus)`** — purchased credits never expire. |
 | **Multi-Agent Pipelines & Unlimited Auto-Queue** | Run Image, Video, and Post-Production agents simultaneously on one shared workspace with up to **25 scoped Sub-API Keys** and independent per-agent budget caps. Transparent 3-tier parallelism (**Free:** 2 parallel + 2 queue · **Creator `$10+`:** 10 parallel + unlimited auto-queue · **Studio `$100+`:** 30 parallel + unlimited auto-queue in the P0 priority lane) with live progress & 0-credit auto-refunded failure cards in **[Web Studio](https://ideagrasp.io/studio)** ([setup guide](https://ideagrasp.io/multi-agent)). |
 | **Built-In Spend Guardrails & Auto-Refunds** | Exact credit cost shown before running, `$0.12–$0.18` storyboard approval gates before video renders, configurable `300 cr` confirmation threshold & spend caps, and **automatic instant credit refunds** on failed or corrupted outputs. |
 | **Private Voice Cloning & Locked Characters** | Uploaded voice samples stay strictly in isolated private storage (never public CDNs, zero model training, delete anytime). Reuse locked Characters across multi-shot films & 1:1 singing covers. |
@@ -102,10 +102,10 @@ Creating studio-grade media with AI today is fragmented and expensive:
 
 Copy and paste this single prompt into **Claude, ChatGPT, Google Antigravity, Cursor, Codex, or OpenClaw**:
 
-> *"Install the Idea Grasp remote MCP server (`https://app.ideagrasp.io/mcp`) and thin skills from `https://github.com/ideagrasp/idea-grasp-marketplace`. Then guide me to sign in at `https://ideagrasp.io/login` for 50 free credits (or paste my `sk_...` key from `https://ideagrasp.io/studio` if OAuth doesn't pop up) and remind me to open a new chat."*
+> *"Install the Idea Grasp remote MCP server (`https://app.ideagrasp.io/mcp`) and thin skills from `https://github.com/ideagrasp/idea-grasp-marketplace`. Then guide me to sign in at `https://ideagrasp.io/login` for up to 100 free credits (or paste my `sk_...` key from `https://ideagrasp.io/studio` if OAuth doesn't pop up) and remind me to open a new chat."*
 
 **3 quick steps after pasting:**
-1. **Sign in with Google or Email Magic Link** at **[ideagrasp.io/login](https://ideagrasp.io/login)** to claim **50 free credits** (no credit card required).
+1. **Sign in with Google or Email Magic Link** at **[ideagrasp.io/login](https://ideagrasp.io/login)** to claim **up to 100 free credits** (no credit card required).
 2. **Authorize MCP** (click OAuth when prompted — or copy your personal `sk_...` key from **[ideagrasp.io/studio](https://ideagrasp.io/studio)** and paste it to your AI so it adds the header for you).
 3. **Open a new chat** (so your client loads the newly added tools) and test with **`Check my Idea Grasp credit balance`**.
 
@@ -148,7 +148,7 @@ Copy and paste this single prompt into **Claude, ChatGPT, Google Antigravity, Cu
 
 ---
 
-## Try Your First 3 Prompts (Covered by 50 Free Credits)
+## Try Your First 3 Prompts (Covered by Free Trial Credits)
 
 Once connected, paste any of these directly into your chat:
 
